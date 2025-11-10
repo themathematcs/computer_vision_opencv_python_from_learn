@@ -1,0 +1,2 @@
+# computer_vision_opencv_python_from_learn
+opencv computer vision class
